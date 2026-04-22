@@ -1,0 +1,20 @@
+
+.fclass {
+    display: inline-block;
+    height: 50px;
+    width: 100px;
+    background-color: lightblue;
+  margin: 5px;
+
+}
+.gclass{
+    display: inline-block;
+    height: 50px;
+    width: 100px;
+    background-color: lightblue;
+  margin: 5px;
+
+}
+.hclass{
+  height: 900px;
+}
